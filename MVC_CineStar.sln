@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36915.13 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MVC_CineStar", "MVC_CineStar\MVC_CineStar.csproj", "{6CB5BF3A-F85C-48CA-9EB7-78AD42D43225}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{6CB5BF3A-F85C-48CA-9EB7-78AD42D43225}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6CB5BF3A-F85C-48CA-9EB7-78AD42D43225}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6CB5BF3A-F85C-48CA-9EB7-78AD42D43225}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6CB5BF3A-F85C-48CA-9EB7-78AD42D43225}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {DC92037F-1B0B-43EE-B75C-687AD15A1DC5}
+	EndGlobalSection
+EndGlobal

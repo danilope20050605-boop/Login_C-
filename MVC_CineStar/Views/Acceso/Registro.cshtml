@@ -1,0 +1,48 @@
+﻿@model MVC_CineStar.Models.Usuario
+@{
+    ViewData["Title"] = "Registro";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+@section Scripts {
+    <script>
+        document.body.classList.add("login-bg");
+    </script>
+}
+
+<div class="row justify-content-center mt-5">
+    <div class="col-md-5">
+        <div class="card shadow">
+            <div class="card-header bg-success text-white text-center">
+                <h4>Crear Cuenta Nueva</h4>
+            </div>
+            <div class="card-body">
+                <form asp-controller="Acceso" asp-action="Registrar" method="post">
+                    <div class="row">
+                        <div class="col-md-6 mb-3">
+                            <label class="form-label">Nombre</label>
+                            <input type="text" asp-for="Nombre" class="form-control" required />
+                        </div>
+                        <div class="col-md-6 mb-3">
+                            <label class="form-label">Apellido</label>
+                            <input type="text" asp-for="Apellido" class="form-control" required />
+                        </div>
+                    </div>
+                    <div class="mb-3">
+                        <label class="form-label">Correo Electrónico</label>
+                        <input type="email" asp-for="Correo" class="form-control" required />
+                    </div>
+                    <div class="mb-3">
+                        <label class="form-label">Contraseña</label>
+                        <input type="password" asp-for="Password" class="form-control" required />
+                    </div>
+
+                    <div class="d-grid gap-2">
+                        <button type="submit" class="btn btn-success">Registrarme</button>
+                        <a asp-action="Login" class="btn btn-link">Ya tengo cuenta, volver al Login</a>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>

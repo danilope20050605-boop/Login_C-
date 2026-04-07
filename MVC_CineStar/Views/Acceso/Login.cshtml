@@ -1,0 +1,60 @@
+﻿@{
+    ViewData["Title"] = "Login";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+@section Scripts {
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+    <script>
+        document.body.classList.add("login-bg");
+
+        var mensajeError = @Html.Raw(Json.Serialize(ViewBag.Error));
+
+        if (mensajeError && mensajeError !== '') {
+            Swal.fire({
+                title: '¡Error de Acceso!',
+                text: mensajeError,
+                icon: 'error',
+                confirmButtonText: 'Entendido',
+                confirmButtonColor: '#2563eb',
+                timer: 5000,
+                timerProgressBar: true
+            });
+        }
+    </script>
+}
+
+<div class="row justify-content-center mt-5">
+    <div class="col-md-4">
+        <div class="card card-login shadow no-select">
+            <div class="card-header bg-primary text-white text-center">
+                <h4 class="mb-0">Iniciar Sesión</h4>
+            </div>
+            <div class="card-body">
+                <form asp-controller="Acceso" asp-action="Entrar" method="post">
+                    <div class="mb-3">
+                        <label class="form-label"><i class="fa-solid fa-envelope me-2"></i>Correo Electrónico</label>
+                        <div class="input-group">
+                            <span class="input-group-text"><i class="fa-solid fa-at"></i></span>
+                            <input type="email" name="correo" class="form-control" required />
+                        </div>
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label"><i class="fa-solid fa-lock me-2"></i>Contraseña</label>
+                        <div class="input-group">
+                            <span class="input-group-text"><i class="fa-solid fa-key"></i></span>
+                            <input type="password" name="clave" class="form-control" required />
+                        </div>
+                    </div>
+
+                    <div class="d-grid gap-2 mt-4">
+                        <button type="submit" class="btn btn-primary btn-primary-custom">Ingresar</button>
+                        <a asp-action="Registro" class="btn btn-link text-decoration-none">¿No tienes cuenta? Regístrate</a>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>

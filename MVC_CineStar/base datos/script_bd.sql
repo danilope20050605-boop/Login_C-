@@ -1,0 +1,14 @@
+CREATE DATABASE la_login;
+GO
+USE la_login;
+
+CREATE TABLE Usuarios (
+    IdUsuario INT PRIMARY KEY IDENTITY(1,1),
+    Nombre VARCHAR(50) NOT NULL,
+    Apellido VARCHAR(50) NOT NULL,
+    Correo VARCHAR(100) UNIQUE NOT NULL,
+    Password VARBINARY(MAX) NOT NULL,
+    FechaRegistro DATETIME DEFAULT GETDATE(),
+    Activo BIT DEFAULT 1
+);
+
